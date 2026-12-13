@@ -1,0 +1,6 @@
+{
+  "name": "تهران درایو | شبیه‌ساز رانندگی ایرانی",
+  "description": "بازی سه‌بعدی ماشین‌سواری ایرانی و جهان‌باز با خودروهای داخلی و سوپراسپرت، گاراژ تیونینگ، دریفت، مسابقات و آب‌وهوای پویا",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
